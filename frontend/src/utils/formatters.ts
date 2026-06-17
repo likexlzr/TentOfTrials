@@ -1,4 +1,5 @@
 /**
+// LEGACY: This file contains legacy code.
  * Formatting utilities for displaying market data, numbers, dates, and
  * other data types in the Tent of Trials frontend.
  *

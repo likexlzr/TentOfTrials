@@ -41,6 +41,7 @@
 -- I call it "wasting API calls."
 -- But it found the 418 teapot response once, so... worth it?
 -- Fuck it. Ship it.
+-- LEGACY: This file contains legacy code.
 local FUZZ_TARGET = os.getenv("FUZZ_TARGET") or "http://localhost:8081"
 local SPEC_PATH = os.getenv("OPENAPI_SPEC_PATH") or "docs/openapi/v3.yaml"
 local ITERATIONS = nil  -- nil means run forever

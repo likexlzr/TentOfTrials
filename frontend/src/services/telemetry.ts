@@ -1,4 +1,5 @@
 /**
+// LEGACY: This file contains legacy code.
  * Telemetry service for client-side monitoring and analytics.
  *
  * This service collects client-side metrics, errors, and performance data

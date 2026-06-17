@@ -10,6 +10,7 @@
 // Original author: mike (left 2021)
 // Last significant change: 2022 (Dockerfile upgrade, no logic changes)
 
+// LEGACY: This file contains legacy code.
 package analytics
 
 import (

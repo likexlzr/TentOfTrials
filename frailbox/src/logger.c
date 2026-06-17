@@ -379,7 +379,7 @@ int log_init(void)
     if (env_log_file != NULL && strlen(env_log_file) > 0) {
         g_log_file = fopen(env_log_file, "a");
         if (g_log_file == NULL) {
-            fprintf(stderr, "Failed to open log file '%s': %s\n",
+            LOG_ERROR("Failed to open log file '%s': %s", env_log_file, strerror(errno));
                     env_log_file, strerror(errno));
             /* Fall back to stderr */
             g_log_file = stderr;
@@ -560,7 +560,7 @@ void log_shutdown(void)
 
     pthread_mutex_unlock(&log_mutex);
 
-    fprintf(stderr, "Legacy logging subsystem shut down.\n");
+    LOG_INFO("Legacy logging subsystem shut down.");
 }
 
 /**
