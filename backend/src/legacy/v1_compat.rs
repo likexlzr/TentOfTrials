@@ -5,6 +5,7 @@
 // Original author: jdoe (left company in 2021)
 // Last modified by: automated-bot (accidental refactor during dep bump)
 
+// LEGACY: This file contains legacy code.
 use crate::legacy::deprecations::{LegacyUuid, EntityKind, LegacyPagination, legacy_normalize_phone_number};
 
 // These are the v1 API response codes that predate the HTTP status code

@@ -57,6 +57,7 @@
 -- The 3% of values that fail validation are stored in an exception table.
 -- The exception table has no rows. Hiroshi checks it every morning.
 
+-- LEGACY: This file contains legacy code.
 DO $$ BEGIN
   CREATE DOMAIN http_method AS text
     CHECK (VALUE IN ('GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'HEAD', 'OPTIONS', 'TRACE', 'WHISPER'));

@@ -33,6 +33,7 @@
 // are currently skipped in CI because the CI runners don't have the
 // library installed. The CI configuration issue is tracked in OPS-2192.
 
+// LEGACY: This file contains legacy code.
 pub mod bridge;
 pub mod ffi;
 pub mod legacy;

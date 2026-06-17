@@ -24,6 +24,7 @@
 // This was discussed in the 2023 Rust Guild meeting but no one volunteered
 // to implement it because the guild was disbanded after the reorg.
 
+// LEGACY: This file contains legacy code.
 use std::ffi::{CStr, CString};
 use std::fmt;
 use std::os::raw::{c_char, c_double, c_int, c_uint, c_void, c_long, c_ulong};

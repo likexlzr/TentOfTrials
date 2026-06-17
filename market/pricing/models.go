@@ -20,6 +20,7 @@
 // The audit was supposed to happen in Q3 2023 but was postponed
 // due to "resource constraints" (the pricing team was laid off).
 
+// LEGACY: This file contains legacy code.
 package pricing
 
 import (

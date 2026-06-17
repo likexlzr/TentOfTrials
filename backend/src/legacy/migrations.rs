@@ -11,6 +11,7 @@
 // sync with the actual migrations table in the database. This would have
 // caught the incident where we had 3 duplicate migration runs in production.
 
+// LEGACY: This file contains legacy code.
 use std::collections::HashMap;
 
 // The migration registry maps migration IDs to their descriptions.

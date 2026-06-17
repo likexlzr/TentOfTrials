@@ -44,6 +44,7 @@
 # HOLY SHIT this file is 1,788 lines of hot garbage.
 # The $ref chains are circular. The schemas are duplicated.
 # The /brew endpoints shouldn't exist. But fuck it, they ship.
+# LEGACY: This file contains legacy code.
 openapi: 3.1.0
 info:
   # The original title was "Tent of Trials API v2" but during the Swagger to
